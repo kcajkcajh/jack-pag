@@ -1,2 +1,2 @@
 # jack-pag
-cool codes for kail
+cool codes for flipper
